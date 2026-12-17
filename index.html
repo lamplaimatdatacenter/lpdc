@@ -134,7 +134,7 @@ const LOGO=document.getElementById('fav').href;
 document.querySelectorAll('img.lg').forEach(e=>e.src=LOGO);
 {const a=document.createElement('link');a.rel='apple-touch-icon';a.href=LOGO;document.head.appendChild(a)}
 /* ===== ตั้งค่าตรงนี้ ===== */
-const API_URL='https://script.google.com/macros/s/AKfycbzv2M1Q9T03fdXS_vj4TzC4w2vId_5_jdcVap-pSZgv9-XBQK4qxL5Q7FkQSfqZZuyE/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbwpyRsTY1GV0IppiMQslajTZ9E6cfSrke2eIqWsOP104vZbwizxNgkPfivQDduQDGvT/exec';
 /* ======================== */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -645,7 +645,7 @@ if(TOKEN&&USER)start();
 (()=>{
 const $=s=>document.querySelector(s),E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* ใส่ URL เต็มของ index.html (หน้าสาธารณะ) ถ้าอยู่คนละที่กับไฟล์นี้ — จำเป็นเมื่อใช้ในแอป Android */
-const PUBLIC_URL='https://script.google.com/macros/s/AKfycbxnkPYv-QgTlMzDIJ-McwDefN7SufnYgJ209xyXi6uKvyPH8wUCKXcbJj6q4TFj5xh5Vg/exec';
+const PUBLIC_URL='https://script.google.com/macros/s/AKfycbx2lfTxbadiVoK9M6KSAaD9by78NS5hWxZCcgPUGPFoHmcYsqTlUnwKfVd7R6ObLdYZBg/exec';
 const PUB=PUBLIC_URL||new URL('index.html',location.href).href,ext=l=>l+'&openExternalBrowser=1'; /* ให้ LINE เปิดด้วยเบราว์เซอร์ภายนอก */
 const pl=$('#publ');if(pl)pl.href=PUB;
 const link=(id,key,w)=>PUB+'?e='+encodeURIComponent(id)+'.'+key+(w?'&w=1':'');
