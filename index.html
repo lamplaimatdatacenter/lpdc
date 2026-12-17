@@ -645,7 +645,7 @@ if(TOKEN&&USER)start();
 (()=>{
 const $=s=>document.querySelector(s),E=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* ใส่ URL เต็มของ index.html (หน้าสาธารณะ) ถ้าอยู่คนละที่กับไฟล์นี้ — จำเป็นเมื่อใช้ในแอป Android */
-const PUBLIC_URL='';
+const PUBLIC_URL='https://lamplaimatdatacenter.github.io/lpdc_complaint/';
 const PUB=PUBLIC_URL||new URL('index.html',location.href).href,ext=l=>l+'&openExternalBrowser=1'; /* ให้ LINE เปิดด้วยเบราว์เซอร์ภายนอก */
 const pl=$('#publ');if(pl)pl.href=PUB;
 const link=(id,key,w)=>PUB+'?e='+encodeURIComponent(id)+'.'+key+(w?'&w=1':'');
